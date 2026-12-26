@@ -1,0 +1,15 @@
+# Installer binaries (uploaded to GitHub Releases instead of committed to Git)
+*.dmg
+*.exe
+*.msi
+*.AppImage
+*.deb
+*.rpm
+*.pkg
+*.zip
+*.tar.gz
+*.app/
+.DS_Store
+
+# Keep checksum manifests tracked
+!releases/**/SHA256SUMS.txt
