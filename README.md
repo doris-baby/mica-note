@@ -76,7 +76,7 @@ brew install --cask --no-quarantine doris-baby/tap/micanote
 | 平台与芯片 | 安装包文件名 | 🇨🇳 国内用户高速源 | 🌍 海外 / GitHub 官方源 | 状态 |
 | :--- | :--- | :--- | :--- | :---: |
 | **macOS（Apple Silicon / M 系列芯片）** | `MicaNote_0.1.0_aarch64.dmg` | [高速下载](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | ✅ 立即下载 |
-| **macOS（Intel 芯片）** | `MicaNote_0.1.0_x64.dmg` | [高速下载](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64.dmg) | 🚧 构建中（见 Releases） |
+| **macOS（Intel 芯片）** | `MicaNote_0.1.0_x64.dmg` | [高速下载](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64.dmg) | ✅ 立即下载 |
 | **Windows 10 / 11（64 位）** | `MicaNote_0.1.0_x64-setup.exe` | [高速下载](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | ✅ 立即下载 |
 | **iOS / Android 手机端** | — | — | — | 🗓️ 公测筹备中 |
 
