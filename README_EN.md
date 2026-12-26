@@ -55,7 +55,7 @@ Meetings, lectures, or daily writing—ready on day one. Live offline captions, 
 
 ---
 
-## ⬇️ Download (v0.1.0 Public Beta)
+## ⬇️ Download (v0.1.1 Public Beta)
 
 ### Recommended for macOS: Zero-Popup Quick Install
 
@@ -75,15 +75,15 @@ Global users can grab installers directly from **GitHub Releases**. Users in mai
 
 | Platform | File | 🌍 Global (GitHub) | 🇨🇳 China Fast Mirror | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| **macOS (Apple Silicon / M-series)** | `MicaNote_0.1.0_aarch64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | ✅ Available |
-| **macOS (Intel)** | `MicaNote_0.1.0_x64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64.dmg) | ✅ Available |
-| **Windows 10 / 11 (x64)** | `MicaNote_0.1.0_x64-setup.exe` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | [Fast Mirror](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | ✅ Available |
+| **macOS (Apple Silicon / M-series)** | `MicaNote_0.1.1_aarch64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.1/MicaNote_0.1.1_aarch64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.1.1/MicaNote_0.1.1_aarch64.dmg) | ✅ Available |
+| **macOS (Intel)** | `MicaNote_0.1.1_x64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.1/MicaNote_0.1.1_x64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.1.1/MicaNote_0.1.1_x64.dmg) | 🚧 Building |
+| **Windows 10 / 11 (x64)** | `MicaNote_0.1.1_x64-setup.exe` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.1/MicaNote_0.1.1_x64-setup.exe) | [Fast Mirror](https://micanote.com/dl/v0.1.1/MicaNote_0.1.1_x64-setup.exe) | 🚧 Building |
 | **iOS / Android** | — | — | — | 🗓️ Coming Soon |
 
-> - Windows `.msi` package is also attached on [GitHub Releases](https://github.com/doris-baby/mica-note/releases/tag/v0.1.0).
+> - Windows `.msi` package is also attached on [GitHub Releases](https://github.com/doris-baby/mica-note/releases/tag/v0.1.1).
 
 > - All releases & changelogs: [GitHub Releases](https://github.com/doris-baby/mica-note/releases)
-> - Checksums (SHA-256): [releases/v0.1.0/SHA256SUMS.txt](./releases/v0.1.0/SHA256SUMS.txt)
+> - Checksums (SHA-256): [releases/v0.1.1/SHA256SUMS.txt](./releases/v0.1.1/SHA256SUMS.txt)
 > - Desktop installers stay around 20 MB; speech packs download on demand the first time you record.
 
 ---
@@ -112,7 +112,7 @@ None at all. Everything stays on your computer—write as much and record as lon
 Never. Every note is a plain file on your drive, and the local core stays free and readable forever.
 
 **Do I really need no account and zero cloud uploads?**
-Yes—just download and open. Nothing is uploaded by default unless you choose to connect your own cloud backup or AI service.
+Yes—just download and open. Notes, recordings, and images stay strictly on your computer with no account required. To alert you about new beta builds, MicaNote performs at most one optional anonymous update check per day (random ID, app version, OS, and chip only—no notes or audio), which you can turn off anytime in Settings. Network access for backups or AI only happens when you configure your own services.
 
 ---
 
