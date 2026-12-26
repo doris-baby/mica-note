@@ -61,7 +61,7 @@ Global users can grab installers directly from **GitHub Releases**. Users in mai
 
 | Platform | File | 🌍 Global (GitHub) | 🇨🇳 China Fast Mirror | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| **macOS (Apple Silicon M1–M4)** | `MicaNote_0.1.0_aarch64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | ✅ Available |
+| **macOS (Apple Silicon / M-series)** | `MicaNote_0.1.0_aarch64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | ✅ Available |
 | **macOS (Intel)** | `MicaNote_0.1.0_x64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64.dmg) | 🚧 Building (see Releases) |
 | **Windows 10 / 11 (x64)** | `MicaNote_0.1.0_x64-setup.exe` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | [Fast Mirror](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | 🚧 Building (see Releases) |
 | **iOS / Android** | — | — | — | 🗓️ Coming Soon |

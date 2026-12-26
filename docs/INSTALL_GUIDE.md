@@ -8,7 +8,7 @@
 
 ### 1. macOS 安装与首次打开
 1. 下载对应芯片的安装包：
-   - **M1 / M2 / M3 / M4（Apple Silicon）**：`MicaNote_0.1.0_aarch64.dmg`
+   - **所有 M 系列芯片（Apple Silicon，含 M1–M5 及更新）**：`MicaNote_0.1.0_aarch64.dmg`
    - **Intel 芯片**：`MicaNote_0.1.0_x64.dmg`
 2. 双击打开 `.dmg`，将 `MicaNote` 拖入「应用程序（Applications）」文件夹。
 3. 公测版尚未完成苹果商店签名，首次打开若出现「无法验证开发者」或「已损坏，无法打开」提示，请任选以下方式处理：
@@ -41,7 +41,7 @@
 
 ### 1. macOS
 1. Download the build matching your Mac:
-   - **Apple Silicon (M1–M4)**: `MicaNote_0.1.0_aarch64.dmg`
+   - **Apple Silicon (All M-series, M1–M5+)**: `MicaNote_0.1.0_aarch64.dmg`
    - **Intel**: `MicaNote_0.1.0_x64.dmg`
 2. Open the `.dmg` and drag `MicaNote` into **Applications**.
 3. Public beta builds are not yet notarized. If macOS blocks the first launch:
