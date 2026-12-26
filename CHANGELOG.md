@@ -7,14 +7,14 @@
 - 🔔 **可选匿名更新检查**：启动后静默检查一次新版本，有更新时在右下角轻提示；仅发送随机编号、版本号、系统与芯片类型（绝不包含笔记、录音或账号信息），可在「设置」中随时关闭，也可点「立即检查更新」。
 - 🧹 **公测界面精简**：隐藏公测期暂未启用的账号订阅与云盘入口，聚焦纯本地体验；优化设置页版本标识。
 - ✍️ **中文文案优化**：将会议模板与场景中的「1-on-1」统一改为更自然的「一对一沟通」。
-- 📦 **安装包发布**：macOS（Apple Silicon / 所有 M 系列芯片，含 M1–M5 及更新）已上线；macOS（Intel）与 Windows 10/11 安装包正在构建中。
+- 📦 **安装包发布**：macOS（Apple Silicon / 所有 M 系列芯片，含 M1–M5 及更新）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）三大平台全部正式上线。
 
 ### English
 - 🖼️ **Pure Local Share & Export Center**: Generate crisp share cards (Paper / Light / Dark themes with optional watermark), copy images straight to clipboard, export PDF via print, standalone offline `.html`, Markdown, or clean plain/rich text—100% locally with no external share links.
 - 🔔 **Optional Anonymous Update Check**: Gently notifies you when a newer beta is available using at most one daily anonymous ping (random ID, version, OS, and chip only—zero notes or recordings). Toggle off anytime in Settings or click **Check for updates now**.
 - 🧹 **Cleaner Public Beta Settings**: Hid inactive billing and cloud-storage entries during the free beta, keeping the interface focused on local-first writing.
 - ✍️ **Copy Polish**: Updated Chinese meeting copy from `"1-on-1"` to natural `"一对一沟通"`.
-- 📦 **Desktop Builds**: macOS (Apple Silicon / all M-series, M1–M5+) is live; macOS (Intel) and Windows 10/11 installers are building now.
+- 📦 **Desktop Builds**: macOS (Apple Silicon / all M-series, M1–M5+), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) are all live.
 
 ## v0.1.0 — Public Beta（公测版） · 2026-12-26
 
