@@ -32,9 +32,9 @@ Meetings, lectures, or daily writing—ready on day one. Live offline captions, 
 
 ## ✨ Preview
 
-![MicaNote Hero Preview](./assets/preview-hero.png)
+![MicaNote Hero Preview](./assets/preview-hero-en.png)
 
-![100% Local-First Architecture](./assets/preview-local-first.png)
+![100% Local-First Architecture](./assets/preview-local-first-en.png)
 
 ---
 
