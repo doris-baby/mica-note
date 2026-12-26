@@ -1,5 +1,17 @@
 # Changelog / 更新日志
 
+## v0.1.2 — Public Beta（公测版） · 2026-12-26
+
+### 简体中文
+- 🔄 **应用内一键自动更新**：支持下载进度显示、签名校验、安装完成一键重启，且录音进行时自动提醒避免误中断。从本版起，后续更新无需再手动重新下载 DMG（macOS 从此告别「已损坏」弹窗）。
+- 🧭 **更清爽的更新入口**：平时保持界面干净，有新版本时在左下角侧边栏浮现轻提示条并在「设置」图标亮起小蓝点；也可随时点击「设置」左下角版本号或 macOS 菜单栏 `MicaNote → Check for Updates…` 手动检查。
+- 📦 **全平台正式上线**：macOS（Apple Silicon / 所有 M 系列芯片，含 M1–M5 及更新）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均已上线并内置自动更新签名清单。
+
+### English
+- 🔄 **One-Click In-App Auto-Updater**: Shows live download progress, verifies signatures automatically, offers one-click restart, and guards active recordings. Starting from v0.1.2, future updates install directly inside MicaNote.
+- 🧭 **Calm Update Entry Points**: Quiet when up to date; shows a compact bottom-left sidebar bar and a tiny blue dot on Settings when an update arrives. You can also click the version badge in Settings or choose `MicaNote → Check for Updates…` on macOS.
+- 📦 **All Desktop Builds Live**: macOS (Apple Silicon / all M-series, M1–M5+), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) are all live with signed updater manifests.
+
 ## v0.1.1 — Public Beta（公测版） · 2026-12-26
 
 ### 简体中文
