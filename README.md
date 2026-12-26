@@ -57,14 +57,30 @@
 
 ## ⬇️ 下载安装包（v0.1.0 公测版）
 
+### macOS 推荐：一行命令免弹窗快速安装
+
+公测版尚未提交苹果商店公证，浏览器直接下载 DMG 可能会触发「已损坏」提示。用下面任一命令安装，**自动识别 M 系列或 Intel 芯片，零弹窗直接打开**：
+
+```bash
+# 方式 1：一行命令自动安装（所有 Mac 通用，优先走国内高速源）
+curl -fsSL https://micanote.com/install.sh | sh
+
+# 方式 2：Homebrew 安装
+brew install --cask --no-quarantine doris-baby/tap/micanote
+```
+
+### 各平台安装包直下
+
 国内用户推荐使用**国内高速源**；海外用户或习惯使用 GitHub 的用户请点击 **GitHub 官方源**。
 
 | 平台与芯片 | 安装包文件名 | 🇨🇳 国内用户高速源 | 🌍 海外 / GitHub 官方源 | 状态 |
 | :--- | :--- | :--- | :--- | :---: |
 | **macOS（Apple Silicon / M 系列芯片）** | `MicaNote_0.1.0_aarch64.dmg` | [高速下载](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_aarch64.dmg) | ✅ 立即下载 |
 | **macOS（Intel 芯片）** | `MicaNote_0.1.0_x64.dmg` | [高速下载](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64.dmg) | 🚧 构建中（见 Releases） |
-| **Windows 10 / 11（64 位）** | `MicaNote_0.1.0_x64-setup.exe` | [高速下载](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | 🚧 构建中（见 Releases） |
+| **Windows 10 / 11（64 位）** | `MicaNote_0.1.0_x64-setup.exe` | [高速下载](https://micanote.com/dl/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.0/MicaNote_0.1.0_x64-setup.exe) | ✅ 立即下载 |
 | **iOS / Android 手机端** | — | — | — | 🗓️ 公测筹备中 |
+
+> - Windows 同时提供 `.msi` 企业安装包（[GitHub Releases](https://github.com/doris-baby/mica-note/releases/tag/v0.1.0)）。
 
 > - 全部版本、更新日志与安装包下载：[GitHub Releases](https://github.com/doris-baby/mica-note/releases)
 > - 文件完整性校验（SHA-256）：[releases/v0.1.0/SHA256SUMS.txt](./releases/v0.1.0/SHA256SUMS.txt)

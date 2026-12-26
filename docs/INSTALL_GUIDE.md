@@ -7,6 +7,16 @@
 ## 简体中文
 
 ### 1. macOS 安装与首次打开
+**推荐免弹窗方式（自动识别 M 系列 / Intel 芯片，无需手动输修复命令）：**
+```bash
+# 方式 A：一行命令自动安装
+curl -fsSL https://micanote.com/install.sh | sh
+
+# 方式 B：Homebrew 安装
+brew install --cask --no-quarantine doris-baby/tap/micanote
+```
+
+**手动下载 DMG 方式：**
 1. 下载对应芯片的安装包：
    - **所有 M 系列芯片（Apple Silicon，含 M1–M5 及更新）**：`MicaNote_0.1.0_aarch64.dmg`
    - **Intel 芯片**：`MicaNote_0.1.0_x64.dmg`
@@ -40,6 +50,16 @@
 ## English
 
 ### 1. macOS
+**Recommended (zero Gatekeeper popups, auto-detects Apple Silicon / Intel):**
+```bash
+# Option A: One-line auto installer
+curl -fsSL https://micanote.com/install.sh | sh
+
+# Option B: Homebrew Cask
+brew install --cask --no-quarantine doris-baby/tap/micanote
+```
+
+**Manual DMG install:**
 1. Download the build matching your Mac:
    - **Apple Silicon (All M-series, M1–M5+)**: `MicaNote_0.1.0_aarch64.dmg`
    - **Intel**: `MicaNote_0.1.0_x64.dmg`
