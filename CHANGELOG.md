@@ -1,5 +1,19 @@
 # Changelog / 更新日志
 
+## v0.1.3 — Public Beta（公测版） · 2026-12-27
+
+### 简体中文
+- 🖼️ **多模态图片 Skill 与 Word（`.docx`）导出**：支持读取笔记中的拍照/截图图片并结合自定义 Skill 直接生成可点击打开/另存为的纯本地 `.docx` 文档。
+- 🔍 **全库自主检索式 AI 问答 & 问答历史**：升级为多工具自主探索引擎（实时展示检索轨迹、自动排除 `Private/` 私密目录、多轮 Prefix Cache 提速），新增按库持久化的「问答历史」抽屉与「存为笔记」一键沉淀。
+- ✨ **AI 复盘 / Skill 执行前确认与草稿暂存**：运行前可调整提示词与上下文范围，生成后先进入草稿卡片支持「采纳写入 / 一句追改 / 沉淀到 Skill / 丢弃」。
+- 🔒 **隐私保护与运行中取消**：全链路严格遵守单篇「禁止 AI 读取」与锁定加密笔记规则（已解锁加密笔记支持手动运行 Skill）；AI 复盘、Skill、问答与本地语音转写均支持运行中随时取消。
+
+### English
+- 🖼️ **Multimodal Image Skills & Word (`.docx`) Export**: Reads photos/screenshots inside notes and generates pure-local `.docx` files directly via Skills with clickable vault attachment links.
+- 🔍 **Agentic Vault Q&A & Persistent History**: Upgraded to a multi-tool exploration harness (live trace, automatic `Private/` folder exclusion, multi-turn prefix caching), plus a vault-scoped Q&A History drawer and one-click **Save as Note**.
+- ✨ **Skill Pre-Run Confirm & Staging Draft Card**: Preview and tweak prompts/context before running; review outputs in a staging card with **Apply / Refine / Save to Skill / Discard**.
+- 🔒 **Privacy Guards & Operation Cancellation**: Consistent enforcement of **AI Off** and locked-note rules (unlocked encrypted notes allow manual Skills); Skills, Q&A, meeting summary, and local ASR can all be cancelled mid-run.
+
 ## v0.1.2 — Public Beta（公测版） · 2026-12-26
 
 ### 简体中文

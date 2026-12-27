@@ -55,7 +55,7 @@
 
 ---
 
-## ⬇️ 下载安装包（v0.1.2 公测版）
+## ⬇️ 下载安装包（v0.1.3 公测版）
 
 ### macOS 推荐：一行命令免弹窗快速安装
 
@@ -75,15 +75,15 @@ brew install --cask --no-quarantine doris-baby/tap/micanote
 
 | 平台与芯片 | 安装包文件名 | 🇨🇳 国内用户高速源 | 🌍 海外 / GitHub 官方源 | 状态 |
 | :--- | :--- | :--- | :--- | :---: |
-| **macOS（Apple Silicon / M 系列芯片）** | `MicaNote_0.1.2_aarch64.dmg` | [高速下载](https://micanote.com/dl/v0.1.2/MicaNote_0.1.2_aarch64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.2/MicaNote_0.1.2_aarch64.dmg) | ✅ 立即下载 |
-| **macOS（Intel 芯片）** | `MicaNote_0.1.2_x64.dmg` | [高速下载](https://micanote.com/dl/v0.1.2/MicaNote_0.1.2_x64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.2/MicaNote_0.1.2_x64.dmg) | ✅ 立即下载 |
-| **Windows 10 / 11（64 位）** | `MicaNote_0.1.2_x64-setup.exe` | [高速下载](https://micanote.com/dl/v0.1.2/MicaNote_0.1.2_x64-setup.exe) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.2/MicaNote_0.1.2_x64-setup.exe) | ✅ 立即下载 |
+| **macOS（Apple Silicon / M 系列芯片）** | `MicaNote_0.1.3_aarch64.dmg` | [高速下载](https://micanote.com/dl/v0.1.3/MicaNote_0.1.3_aarch64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.3/MicaNote_0.1.3_aarch64.dmg) | ✅ 立即下载 |
+| **macOS（Intel 芯片）** | `MicaNote_0.1.3_x64.dmg` | [高速下载](https://micanote.com/dl/v0.1.3/MicaNote_0.1.3_x64.dmg) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.3/MicaNote_0.1.3_x64.dmg) | ✅ 立即下载 |
+| **Windows 10 / 11（64 位）** | `MicaNote_0.1.3_x64-setup.exe` | [高速下载](https://micanote.com/dl/v0.1.3/MicaNote_0.1.3_x64-setup.exe) | [GitHub 下载](https://github.com/doris-baby/mica-note/releases/download/v0.1.3/MicaNote_0.1.3_x64-setup.exe) | ✅ 立即下载 |
 | **iOS / Android 手机端** | — | — | — | 🗓️ 公测筹备中 |
 
-> - Windows 同时提供 `.msi` 企业安装包（[GitHub Releases](https://github.com/doris-baby/mica-note/releases/tag/v0.1.2)）。
+> - Windows 同时提供 `.msi` 企业安装包（[GitHub Releases](https://github.com/doris-baby/mica-note/releases/tag/v0.1.3)）。
 
 > - 全部版本、更新日志与安装包下载：[GitHub Releases](https://github.com/doris-baby/mica-note/releases)
-> - 文件完整性校验（SHA-256）：[releases/v0.1.2/SHA256SUMS.txt](./releases/v0.1.2/SHA256SUMS.txt)
+> - 文件完整性校验（SHA-256）：[releases/v0.1.3/SHA256SUMS.txt](./releases/v0.1.3/SHA256SUMS.txt)
 > - 安装包保持约 20 MB 轻量体积，离线语音模型会在你首次使用时按需下载。
 
 ---
