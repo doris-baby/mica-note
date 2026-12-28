@@ -1,5 +1,21 @@
 # Changelog / 更新日志
 
+## v0.1.8 — Public Beta（公测版） · 2026-12-28
+
+### 简体中文
+- ✨ **左下角常驻版本与更新入口**：左侧栏底部新增紧凑常驻版本号（无更新低调显示 `vX.Y.Z`，有更新高亮脉冲胶囊并带升级图标）；解耦同日启动检查与每日匿名计数，同日重启不再丢失新版本提示。
+- 🛡️ **精简「安全与隐私」页**：移除容易引发疑虑的统计说明卡片，将中性的「自动检查更新」开关统一收口至软件更新弹窗底部（关闭后后台零请求，手动检查也不附带随机 ID）。
+- 🎙️ **默认语音转写加固 SenseVoice**：统一归一化空值与未知 ASR 引擎/模型配置至本地 `SenseVoice-Small int8`，同时完整保留用户已选模型。
+- 🌐 **官网全新定位**：升级为「通用 AI 懂世界，它只懂你」纯本地个人 AI 知识库，展示全库溯源问答、研学脑图与互动复习卡、自定义 AI Skill 及本地 Ollama 支持。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- ✨ **Permanent Bottom-Left Update Entry**: Added a compact version/update pill in the sidebar footer (subtle `vX.Y.Z` when current, pulsing highlight pill when an update is available) and decoupled startup version checks from daily ping deduplication so same-day restarts retain update indicators.
+- 🛡️ **Cleaner Security & Privacy Tab**: Removed the defensive telemetry card from Settings → Security & Privacy and moved a neutral "Automatically check for updates" toggle into the Software Update modal footer (zero background requests and no client ID when disabled).
+- 🎙️ **Default SenseVoice ASR Hardening**: Normalized empty or unknown ASR engine/model values to local `SenseVoice-Small int8` while preserving valid user selections.
+- 🌐 **Website Repositioning**: Upgraded `micanote.com` as a 100% local-first personal AI knowledge base showcasing cited vault Q&A, interactive mind maps & flashcards, custom AI Skills, and local Ollama support.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.1.7 — Public Beta（公测版） · 2026-12-28
 
 ### 简体中文
