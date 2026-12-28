@@ -1,5 +1,21 @@
 # Changelog / 更新日志
 
+## v0.1.7 — Public Beta（公测版） · 2026-12-28
+
+### 简体中文
+- ⚡ **跨平台前置声学回声门控（macOS & Windows）**：在 AGC、说话人分离与离线转写之前，利用系统轨自动对麦克风轨执行底噪扣除与 `±300ms` 滞后对齐（适配 macOS CoreAudio Tap 与 Windows WASAPI 缓冲抖动），静音屏蔽外放回声段（附 `10ms` 淡入淡出，不改写原始 WAV），大幅减少无效 `Qwen3-ASR` / `Whisper` 推理；自动保护双讲语音及起止边界，并在双轨时长偏差异常或线下无系统音时安全跳过。
+- 🧊 **离线转写静音降温模式（默认开启）**：离线本地 ASR 迁出公共阻塞池，改跑在独立低优先级线程（macOS `QOS_CLASS_UTILITY` / Windows `THREAD_PRIORITY_BELOW_NORMAL`）；根据逻辑核数智能限流重型自回归模型线程数并加入温和冷却间隙，显著减少风扇噪音与发热。
+- 🚀 **$O(M^2)$ 确定性聚类与单 VAD 复用**：将说话人聚类升级为 Lance–Williams $O(M^2)$ UPGMA（保留 `1e-5` 量化并列裁决），合并过碎短轮次并丢弃静音段，每轨仅执行一次 AGC 并复用单一 VAD 实例。
+- 📊 **实时进度与重型模型提示**：「重新精转」按钮实时显示百分比与悬停阶段详情；「设置 → 语音转写」新增「离线转写静音降温模式」开关及重型 CPU 模型温和提示。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- ⚡ **Cross-Platform Pre-ASR Acoustic Echo Gating (macOS & Windows)**: Suppresses speaker-leakage echo on the in-memory microphone buffer against the system track *before* AGC, diarization, and ASR with noise-floor subtraction and `±300ms` lag alignment (handling macOS CoreAudio Tap and Windows WASAPI buffer jitter), preserving double-talk boundaries and safely skipping duration mismatches or silent in-person tracks without altering on-disk WAVs.
+- 🧊 **Quiet Thermal Mode (Enabled by Default)**: Runs offline local ASR on a dedicated low-priority thread (macOS `QOS_CLASS_UTILITY` / Windows `THREAD_PRIORITY_BELOW_NORMAL`), caps heavy autoregressive model threads by logical CPU count, and adds cancel-checked cooldown pauses to cut fan noise and heat.
+- 🚀 **$O(M^2)$ Deterministic Clustering & Reusable VAD**: Upgrades `cluster_speaker_embeddings` to Lance–Williams $O(M^2)$ UPGMA with exact `1e-5` quantized tie-breaking, coalesces fragmented turns while dropping tiny/silent ones, normalizes each track once, and reuses a single VAD instance across `>20s` turns.
+- 📊 **Real-Time Progress & Thermal Guidance**: Shows live percentage and localized stage tooltips during re-transcription, plus a **Quiet Thermal Mode** toggle and calm CPU model hint in Settings.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.1.6 — Public Beta（公测版） · 2026-12-28
 
 ### 简体中文
