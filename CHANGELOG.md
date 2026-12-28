@@ -1,5 +1,19 @@
 # Changelog / 更新日志
 
+## v0.1.9 — Public Beta（公测版） · 2026-12-29
+
+### 简体中文
+- 📄 **系统级关联直接打开本地 `.md` 文档**：补齐 macOS / Windows Markdown 文件关联（`CFBundleDocumentTypes` / `UTImportedTypeDeclarations`，支持 `.md`、`.markdown`、`.mdown`、`.mkd`、`.mkdn`），完整处理冷启动、热启动与拖放打开；库内文档自动同步索引并打开，库外文档支持无污染独立编辑（原子写回、相对路径图片预览/粘贴、在访达中显示及一键导入笔记库）。
+- 📋 **支持复制粘贴 `.md` 文档**：读取原生剪贴板文件列表（解析 macOS Finder `file:///.file/id=...` 引用 URL，并优先于 Finder 附带文件图标），支持将 `.md` 文档直接粘贴到编辑区正文（空笔记单文件保留 YAML frontmatter，其余智能去除 frontmatter 后合并）或粘贴到笔记目录/空白工作区一键导入并自动去重；同时修复编辑器右键粘贴在 WKWebView 下静默失效的问题。
+- ✍️ **主编辑区字体渲染与笔画粗细优化**：为主编辑区与行内标题恢复 CoreText 自然笔画平滑（`subpixel-antialiased`），正文字号调整至 `15px`（`font-weight: 430`、行高 `1.68`），加深正文/标题/加粗/引用墨色对比度并微调列表圆点、待办复选框、光标宽度与分隔线。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- 📄 **OS Markdown File Association & External Opening**: Registered `.md`, `.markdown`, `.mdown`, `.mkd`, and `.mkdn` (`net.daringfireball.markdown`) on macOS and Windows with cold-start, warm-start, and drag-and-drop handling. Files inside the active vault sync and open as normal notes; external files open cleanly without creating `.micanote/` metadata (atomic in-place save, relative image preview/paste, Reveal in Finder, standalone no-vault editor, and one-click Import to Vault).
+- 📋 **Native Copy & Paste for `.md` Files**: Reads OS clipboard file URLs directly (resolving macOS Finder `file:///.file/id=...` reference URLs and prioritizing `.md` files over Finder icons) to paste Markdown content into the editor (smart YAML frontmatter merge) or import copied files directly into vault folders with numeric deduplication, and fixes WKWebView editor right-click Paste fallback.
+- ✍️ **Firmer Main Editor Typography**: Restored CoreText stem-weight smoothing (`subpixel-antialiased`) in the CodeMirror 6 editor and inline title, tuned body text to `15px` / weight `430` / line height `1.68`, deepened ink contrast for prose/headings/bold/quotes, and refined bullets, checkboxes, cursor width, and dividers.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.1.8 — Public Beta（公测版） · 2026-12-28
 
 ### 简体中文
