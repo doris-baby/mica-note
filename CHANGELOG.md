@@ -1,5 +1,17 @@
 # Changelog / 更新日志
 
+## v0.1.4 — Public Beta（公测版） · 2026-12-28
+
+### 简体中文
+- ✍️ **主编辑区排版与字号优化**：将正文字号由 `16px` 调整为更清爽耐看的 `14px`（行高 `1.65`），行内标题由 `26px` 调整为 `22px`，并同步微调各级标题（H1–H6）、代码块、标签、列表圆点与待办复选框比例。
+- 🛠️ **修复 macOS 应用内更新双 Dock 图标**：优化更新后「立即重启」流程（等待旧进程完全退出后再以非 `-n` 方式重新拉起），避免重启后程序坞并排出现两个 MicaNote 图标（从 `v0.1.4` 起后续升级生效）。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- ✍️ **Refined Main Editor Typography Scale**: Tuned body text from `16px` to a calmer `14px` (`1.65` line height), inline title from `26px` to `22px`, and rebalanced headings (H1–H6), code blocks, tags, bullets, and task checkboxes.
+- 🛠️ **Fixed Duplicate macOS Dock Icon on Update Restart**: Updated the macOS post-update relaunch flow to wait for the old PID to exit before reopening cleanly without `-n`, reusing the pinned Dock icon (takes effect on upgrades from `v0.1.4` onward).
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.1.3 — Public Beta（公测版） · 2026-12-27
 
 ### 简体中文
