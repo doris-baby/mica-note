@@ -1,5 +1,19 @@
 # Changelog / 更新日志
 
+## v0.1.6 — Public Beta（公测版） · 2026-12-28
+
+### 简体中文
+- 📎 **行内证据角标与会议原声时间戳跳转**：全库 AI 问答升级为可点击行内角标（`[1]`、`[2 ▶ MM:SS]`），支持悬停预览原文摘要与防幻觉校验（过滤虚构标题与无效时间戳、重复引用自动去重），点击后在编辑器高亮定位目标行并支持打开逐字稿抽屉精确跳转播放对应原声。
+- 🧠 **互动课程脑图与主动回忆自测卡（仅「学习与科研」场景）**：基于笔记与课程逐字稿生成可折叠横向 SVG 概念脑图与翻卡自测牌组（严格限定 `study` 场景，办公与极简场景不展示入口）；支持掌握度本地持久化、未掌握筛选、随机打乱、键盘快捷键、溯源/原声跳转以及一键另存为同级 Markdown 笔记。
+- 🎙️ **说话人归类与声纹识别稳态修复**：锁定 VAD/CAM++ 单线程确定性推理与量化聚类（重复归类结果严格一致），在录音目录持久化 `.segments.json` 分轨元数据（含抗外放回声底噪分轨判定），引入声纹匹配置信边距门控与冲突告警、幂等自定义姓名保留，并在「设置 → 本地声纹库」新增一键清空按钮。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- 📎 **Inline Evidence Citations & Audio Timestamp Jump**: AskVault Q&A now renders clickable inline citation pills (`[1]`, `[2 ▶ MM:SS]`) with portal hover excerpt previews, anti-hallucination verification (filtering fabricated note links and invalid timestamps, deduplicating repeated references), CodeMirror 6 flash line highlighting, and race-free `TranscriptDrawer` audio seeking and playback.
+- 🧠 **Interactive Course Mind Map & Active-Recall Flashcards (Study Preset Only)**: Generates collapsible horizontal SVG concept mind maps and flip-card decks grounded in note headings and lecture transcripts (strictly gated to the `study` preset; hidden in `work` and `minimal`), with persistent mastery tracking, unmastered filter, shuffle, keyboard shortcuts, source/audio jump, and save-as-Markdown.
+- 🎙️ **Deterministic Speaker Diarization & Voiceprint Stability**: Pins single-threaded VAD/CAM++ inference and quantized clustering tie-breaking for repeatable speaker assignments, persists `.segments.json` track metadata with noise-floor-aware speakerphone-echo fallback, adds margin-gated voiceprint matching with conflict warnings, preserves custom names strictly by majority, and adds a **Clear all** button in Settings.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.1.5 — Public Beta（公测版） · 2026-12-28
 
 ### 简体中文
