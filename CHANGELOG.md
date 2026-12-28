@@ -1,5 +1,21 @@
 # Changelog / 更新日志
 
+## v0.1.5 — Public Beta（公测版） · 2026-12-28
+
+### 简体中文
+- 🛡️ **会议录音开始即绑定笔记**：启动录音时立即原子写入 `.session.json`（含 `session_id`、`note_path`、`status: "recording"`）并将 `audio_session` 写入笔记 frontmatter（支持录音中重命名同步与重点标记增量落盘），macOS / Windows 双平台同步生效。
+- 📝 **实时逐字稿逐句增量落盘**：每句实时转写完成即追加写入 `live_transcript.jsonl`，说话人改名原子同步，并修复 UI 监听挂载时误清实时说话人上下文的问题。
+- 🩹 **异常中断检测与一键恢复**：`MacosAudioTap` 区分正常 `stop` 与父进程 EOF/信号中断（标记 `interrupted`），支持未封尾 WAV 文件头原地修复，并在启动时于主编辑区顶部提供可操作恢复横幅（一键恢复录音与实时逐字稿，或忽略但保留音频）。
+- 🔒 **录音中关闭窗口/退出保护**：拦截录音期间误关窗口或退出操作，提供「继续录音」「隐藏窗口/最小化后台继续录（macOS 点击 Dock 可恢复）」「停止、保存并退出」，并在强制退出或更新重启前执行非阻塞收尾刷盘。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- 🛡️ **Immediate Recording-to-Note Binding**: Atomically persists `.session.json` (`session_id`, `note_path`, `status: "recording"`) and writes `audio_session` to note frontmatter on start (with live rename sync and incremental `bookmarks.json`) across macOS and Windows.
+- 📝 **Incremental Live Transcript Journaling**: Appends every finalized live utterance to `live_transcript.jsonl`, rewrites atomically on speaker rename, and fixes the bug where listener mount cleared live speaker tracking.
+- 🩹 **Interrupted-Session Detection & One-Click Recovery**: `MacosAudioTap` now distinguishes explicit `stop` from parent EOF/signals (`interrupted`), repairs unfinalized WAV headers in place, and shows an actionable startup recovery banner with **Recover** and **Dismiss** (audio files preserved).
+- 🔒 **Active Recording Close/Quit Guard**: Intercepts accidental window close or quit while recording, offering **Keep Recording**, **Hide Window (macOS, Dock click restores) / Minimize (Windows)**, or **Stop, Save & Quit**, plus non-blocking emergency finalization on forced exit or update restart.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.1.4 — Public Beta（公测版） · 2026-12-28
 
 ### 简体中文
