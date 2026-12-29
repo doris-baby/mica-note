@@ -1,5 +1,29 @@
 # Changelog / 更新日志
 
+## v0.2.1 — Public Beta（公测版） · 2026-12-29
+
+### 简体中文
+- ⏰ **待办事项截止时间与双通道到期提醒**：
+  - **Obsidian 兼容语法与解析回写**：支持在 Markdown 待办行中使用规范语法 `📅 YYYY-MM-DD` / `📅 YYYY-MM-DD HH:mm`（并兼容读取 `@due(...)`、`[due:: ...]`），日常笔记未完成待办顺延自动保留截止时间；SQLite 索引支持旧库幂等迁移、历史待办一次性回填、紧迫度排序及日历到期计数。
+  - **应用内提醒 + 系统原生通知**：集成 `tauri-plugin-notification` 与 30 秒定时扫描/启动补发，采用防行号漂移指纹去重（`.micanote/reminder-state.json`），支持 `Private/` 目录系统通知内容脱敏与超过 3 条汇总推送，并提供一键完成、稍后提醒（15 分钟 / 1 小时 / 明天 `09:00`）、跳转定位与忽略。
+  - **编辑器与侧栏联动**：Live Preview 渲染可点击彩色截止徽章（逾期/今日/未来/已完成），支持 `/due` 斜杠补全、左侧待办面板分组筛选与快捷新建、MiniCalendar 到期红点提示、设置页提醒配置与中英文双语界面。
+- 📎 **Obsidian 兼容笔记附件管理与富卡片渲染**：
+  - **4 种存放策略与双格式链接**：默认 `_assets/`，支持指定文件夹、库根目录、当前笔记同目录、当前笔记下子文件夹；支持最短唯一 `![[file.ext]]` 与相对路径 Markdown 链接（重名自动 `-2`/`-3` 去重，单文件上限 200 MB，跳过代码块安全重写）。
+  - **多入口导入与安全打开**：支持原生拖放（区分 `.md` 与非 Markdown 附件并加路径白名单授权）、剪贴板复制粘贴本地文件（Word/PPT/Excel/PDF 等与图片）、系统文件选择器、`/file` 与 `[[`/`![[` 附件补全、另存为、在访达/资源管理器中显示，以及 12 类高风险可执行后缀拦截与跨平台安全打开。
+  - **富附件卡片与文件树管理**：Live Preview 区分图片预览与非图片交互式附件卡片（类型徽章、大小、打开/定位/另存为/缺失提示）；左侧栏支持按需切换「显示附件」、重命名同步更新全库链接与带引用计数警告的删除确认弹窗。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- ⏰ **Task Due Dates, Times & Dual Reminders**:
+  - **Obsidian-Compatible Markdown Syntax**: Parses and atomically writes `📅 YYYY-MM-DD` / `📅 YYYY-MM-DD HH:mm` (plus read compatibility for `@due(...)` and `[due:: ...]`), preserves deadlines on daily carry-over, and upgrades legacy SQLite indexes idempotently with one-time backfill, urgency sorting, and calendar `due_task_count`.
+  - **In-App Banner & OS Native Notifications**: Integrates `tauri-plugin-notification` with a 30s ticker, startup catch-up, line-shift-resistant deduplication (`.micanote/reminder-state.json`), `Private/` OS notification redaction, summary collapsing (>3 items), and quick actions to Complete, Snooze (15m / 1h / Tomorrow `09:00`), Open at line, or Dismiss.
+  - **Editor, Panel & Calendar UX**: Clickable semantic due-date pills in Live Preview, `/due` slash completions, sidebar Tasks panel filters & quick-add presets, MiniCalendar deadline dots, reminder settings with permission check & test notification, and full `zh`/`en` localization.
+- 📎 **Obsidian-Compatible Note Attachments & Rich Cards**:
+  - **4 Storage Modes & Dual Link Formats**: Configurable `specified_folder` (default `_assets/`), `vault_root`, `same_folder`, and `subfolder_under_note`, inserting shortest-unique `![[file.ext]]` or relative percent-encoded Markdown links with `-2`/`-3` collision numbering and a 200 MB per-file limit.
+  - **Multi-Channel Import & Safety Guards**: Supports native drag-and-drop (split `.md` vs attachment routing with drop allowlist), Finder/Explorer copy-paste, file picker, `/file` and `[[`/`![[` attachment autocomplete, Save As, Reveal in Finder/Explorer, and an executable/installer extension blocklist with hardened cross-platform launching.
+  - **Interactive Attachment Cards & Sidebar Lifecycle**: Renders non-image embeds as rich Live Preview cards (type icon, extension, size, open/reveal/save-as/missing state), plus a persisted **Show Attachments** sidebar toggle with link-rewriting rename and reference-warning delete confirmation.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.2.0 — Public Beta（公测版） · 2026-12-29
 
 ### 简体中文
