@@ -1,5 +1,27 @@
 # Changelog / 更新日志
 
+## v0.2.2 — Public Beta（公测版） · 2026-12-29
+
+### 简体中文
+- 🎧 **录音文件一键定位与友好导出**：
+  - **跨平台文件定位**：在录后栏 `MeetingBar` 增加一键「定位音频」与下拉菜单（支持定位混音轨、系统/对方轨、麦克风轨或直接打开本场录音目录），在逐字稿抽屉 `TranscriptDrawer` 的音轨切换旁增加定位与导出图标（兼容 macOS `open -R` / Windows `explorer /select,` / Linux `xdg-open`）。
+  - **友好命名 WAV 导出与存储概览**：支持将任意音轨另存为 `<笔记标题>-<音轨>.wav`；「设置 → 语音转写」新增「本机录音存储位置」卡片，展示存储路径、场次与磁盘占用，并可一键打开录音总目录（原始 WAV 保持在系统目录，避免拖慢 Vault 同步）。
+- 🌐 **Skill 离线图文 HTML 报告输出**：
+  - **自包含离线报告管线**：新增 `export_html` 输出模式与分句否定词防护的意图识别（兼容用户直接修改内置「通用会议纪要」Skill 要求输出 HTML / HTML5 / 网页版报告），自动生成含现代卡片排版、表格与内联 SVG 的单文件 `.html` 报告（弱模型未返回 HTML 时自动从 Markdown 降级生成美观卡片报告），并自动将笔记引用的本地图片内联为 Base64 Data URI。
+  - **安全沙箱预览与运行时格式切换**：生成与读取均执行严格离线消毒（剥离 `<script>`/`<iframe>`/`<object>`/`<embed>`/`<base>`、内联事件与危险协议并注入离线 CSP）；应用内 `HtmlArtifactPreviewModal` 与 Skill 工坊均采用 `<iframe sandbox="">` 隔离预览（支持自适应 / 阅读 / 手机宽度切换、浏览器打开、另存为、定位文件），点击笔记内 `.html` 链接默认在安全沙箱内预览；运行前确认框新增「输出格式」下拉开关，可临时覆盖或一键保存回 Skill。
+- 🔗 **双向链接视觉优化**：将编辑器内 `[[wikilink]]` 调整为标准高对比度超链接蓝（浅色 `#1d4ed8` / 深色 `#60a5fa`），增强下划线与悬停反馈，并同步优化右侧反向链接卡片悬停色。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- 🎧 **One-Click Recording Audio Reveal & Friendly Export**:
+  - **Cross-Platform Reveal**: Added a one-click **Locate Audio** button and dropdown menu in `MeetingBar` (reveal mixed/system/mic tracks or open the session folder) plus Reveal & Export icon buttons beside the track selector in `TranscriptDrawer` (macOS `open -R`, Windows `explorer /select,`, Linux `xdg-open`).
+  - **Friendly WAV Export & Storage Overview**: Export any track as `<note-title>-<track>.wav`. Settings → ASR now shows the local recordings root path, session count, total disk usage, and an **Open Recordings Folder** button while keeping raw WAVs outside the Vault to keep sync fast.
+- 🌐 **Offline Visual HTML Report Output for Skills**:
+  - **Self-Contained HTML5 Pipeline**: Adds `export_html` mode and negation-aware intent detection (so customizing General Meeting Minutes to request HTML/HTML5/web reports works seamlessly), generates card-based offline `.html` reports with inline CSS/SVG (plus Markdown fallback), and embeds referenced local Vault images as Base64 data URIs.
+  - **Sandboxed Preview & Runtime Format Switcher**: Strictly sanitizes HTML on generation and load (stripping `<script>`, `<iframe>`, `<object>`, `<embed>`, `<base>`, inline `on*`, and `javascript:`/`vbscript:` URLs and enforcing offline CSP). `HtmlArtifactPreviewModal` and Skill Workshop render inside `<iframe sandbox="" referrerPolicy="no-referrer" srcDoc={...} />` with viewport width toggles, clicking `.html` links opens the sandboxed preview by default, and the Skill confirmation popover adds an **Output Format** override selector.
+- 🔗 **Standard Link-Blue Wikilinks**: Updated `[[wikilink]]` styling in CodeMirror 6 to high-contrast standard hyperlink blue (`#1d4ed8` light / `#60a5fa` dark) with clearer underlines and matching backlink hover states.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.2.1 — Public Beta（公测版） · 2026-12-29
 
 ### 简体中文
