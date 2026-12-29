@@ -1,5 +1,21 @@
 # Changelog / 更新日志
 
+## v0.2.0 — Public Beta（公测版） · 2026-12-29
+
+### 简体中文
+- 🧠 **双轨 AI Agent 引擎升级（安装包零膨胀）**：
+  - **轨道 A — 原生 Rust Harness 全面进化**：新增「深度研究」模式与最多 3 路并行 `delegate_subresearch` 子调研（嵌套执行轨迹、参数预览与耗时）、提案式协作编辑（`propose_create_note` / `propose_update_note` 统一逐行 Diff 预览、单条/批量应用、冲突检测与一键撤回）、长会话结构化压缩、会话分叉、轨迹 Markdown 导出，以及默认关闭、本机运行的定时工作流（每日复盘草稿、每周周报、自定义间隔）。
+  - **轨道 B — 隐私强制本地 MCP 网关与可选 DeepSeek Harness 桥接**：桌面端内置 `--mcp-stdio` 模式直连 `mica-mcp`（复用 `mica-core` 隐私红线，严格隔离 `Private/`、加密笔记、`ai: false`、`#private` 与伴生会议逐字稿）；可选在「设置 → AI 模型 & Key」按需安装或接入外部 `@deepseek-ai/dsh`（默认禁用 OTel 遥测、隔离沙箱并屏蔽直连主机文件/终端工具），安装包不内置 Node.js / Python / `dsh`。
+- 🔧 **真实 `dsh@0.4.0-rc.1` 协议与稳定性修复**：完成动态 `@deepseek-ai/dsh-llm-pi-ai/provider` 路由挂载与密钥作用域收敛（`MICA_LLM_API_KEY`）、真实 `assistant/message` / `tool/call` / `tool/result` / `turn/end` / `subagent.*` 协议解析与根/子会话生命周期隔离，并补充 `SettingsModal` 模型列表空值保护。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- 🧠 **Dual-Track AI Agent Upgrade (Zero Installer Bloat)**:
+  - **Track A — Upgraded Native Rust Harness**: Adds **Deep Research** mode with up to 3 parallel `delegate_subresearch` sub-agents (nested execution traces with durations and arg/output previews), **proposal-based collaborative editing** (`propose_create_note` / `propose_update_note` with unified line diffs, conflict detection, apply/reject, and rollback), structured conversation compaction, session forking, Markdown trajectory export, and disabled-by-default local scheduled workflows (daily digest, weekly review, custom intervals).
+  - **Track B — Privacy-Enforced Local MCP Gateway & Optional DeepSeek Harness Bridge**: Adds `--mcp-stdio` serving `mica-mcp` with centralized `mica-core` privacy checks across `Private/`, encrypted notes, `ai: false`, `#private`, and companion meeting transcripts. Optionally install or connect an external `@deepseek-ai/dsh` runtime on demand (OTel telemetry disabled, sandboxed cwd, direct host fs/shell tools disabled). Node.js, Python, and `dsh` are never bundled into installers.
+- 🔧 **Real `dsh@0.4.0-rc.1` Protocol & Hardening Fixes**: Dynamic `@deepseek-ai/dsh-llm-pi-ai/provider` route mounting with scoped `MICA_LLM_API_KEY`, real `assistant/message`, `tool/call`, `tool/result`, `turn/end`, and `subagent.*` parsing with root/child session isolation, plus `Array.isArray` hardening for model listing in `SettingsModal`.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.1.9 — Public Beta（公测版） · 2026-12-29
 
 ### 简体中文
