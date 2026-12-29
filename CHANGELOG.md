@@ -1,5 +1,23 @@
 # Changelog / 更新日志
 
+## v0.2.3 — Public Beta（公测版） · 2026-12-29
+
+### 简体中文
+- 🛠️ **修复 Skill 输出 HTML 图文排版时源码直接写入笔记的问题**：
+  - **意图与否定词识别修正**：修复单字「非」误匹配「非常」及整句「严禁 / 不要」误杀正常 HTML 输出要求的问题（例如「严禁捏造未出现的结论，用 HTML 输出」「输出非常美观的 HTML」），扩展「用/使用/采用 HTML」「HTML 样式/卡片/文档/代码」及输出上下文中的独立 `- HTML` / `（HTML）` 识别。
+  - **正文级格式感知**：`SkillInfo` 新增 `detected_output_format` 字段，用户仅修改内置「通用会议纪要」等 Skill 正文时，界面也能准确显示 HTML 徽标并走图文报告生成流程。
+  - **全链路输出侧自动兜底**：在 `run_skill`、`preview_skill_on_meeting`、`refine_skill_draft`、`apply_skill_draft` 全链路加入输出侧 HTML 自动识别，支持无围栏 `<style>...</style><div>...</div>` 碎片提取、被截断的未闭合围栏恢复，并过滤误写进 `mica-summary` 的 HTML 标签，确保笔记与草稿卡片中不再出现原始 HTML 代码（同时避免对长 Markdown 中的短 HTML 示例代码误判）。
+  - **交互式 HTML 卡片与自动弹窗预览**：笔记内改为输出 Obsidian 嵌入卡片 `![[_assets/<file>.html|<file>.html]]` + 纯净 Markdown 摘要，编辑器卡片新增主按钮 **预览 / Preview**；生成或草稿微调出 HTML 报告后自动刷新缓存并弹出离线沙箱预览窗口（支持自适应 / 阅读 / 手机宽度切换、浏览器打开、另存为与文件定位）。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均附带签名更新包与 `latest.json`。
+
+### English
+- 🛠️ **Fix Raw HTML Source Leaking into Notes from Skills**:
+  - **Target-Aware Negation & Broader Intent Detection**: Fixes false negation matches (such as `"非"` matching `"非常"` or unrelated `"严禁"`/`"不要"` clauses rejecting HTML output) and recognizes common phrasings like `"用/使用/采用 HTML"`, `"HTML 样式/卡片/文档/代码"`, and standalone `- HTML` / `(HTML)` bullets in output-format context.
+  - **Body-Based Format Detection**: Exposes optional `detected_output_format` on `SkillInfo` so editing only a Skill's prompt body (e.g., General Meeting Minutes) updates the HTML badge and workflow automatically.
+  - **Output-Side HTML Auto-Detection Across All Paths**: Automatically detects and materializes HTML documents across `run_skill`, `preview_skill_on_meeting`, `refine_skill_draft`, and `apply_skill_draft`, recovers unfenced `<style>...</style><div>...</div>` fragments and truncated unclosed fences, strips HTML accidentally placed in `mica-summary`, and avoids false positives on short HTML code snippets inside long Markdown notes.
+  - **Rich HTML Attachment Card & Auto-Open Preview**: Replaces the plain blockquote link with an Obsidian embed (`![[_assets/<file>.html|<file>.html]]`) plus clean Markdown summary, adds a prominent **Preview** button to the CM6 attachment card, refreshes attachment metadata cache, and automatically opens the sandboxed `HtmlArtifactPreviewModal` when an HTML report finishes generating.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) ship with signed updater archives and `latest.json`.
+
 ## v0.2.2 — Public Beta（公测版） · 2026-12-29
 
 ### 简体中文
