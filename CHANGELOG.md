@@ -1,5 +1,27 @@
 # Changelog / 更新日志
 
+## v0.2.9 — Public Beta（公测版） · 2026-12-30
+
+### 简体中文
+- 🔍 **主编辑区搜索与替换全新移至顶部（参考 Obsidian 体验）**：
+  - **顶部固定停靠、不遮挡正文**：按 `⌘F`（Windows 为 `Ctrl+F`）或从右上角「更多」菜单打开「查找与替换」，搜索栏固定停靠在编辑区顶部，长文档滚动时始终可见；分屏模式各自独立搜索，独立打开外部笔记文件时同样支持。
+  - **紧凑查找 + 一键展开替换**：默认单行展示查找输入框、实时命中计数（如 `1 / 12`、`无结果`、`正则无效`）、区分大小写（`Aa`）、全字匹配、正则匹配与上/下一个跳转；点击「替换」按钮或按 `⌥⌘F`（Windows 为 `Ctrl+H`）即可展开替换行，支持「替换」与「全部替换」。
+  - **完整中英文双语同步**：搜索与替换栏内所有按钮、占位符、提示与跳转行弹窗均跟随 MicaNote 语言设置（中文版全中文、英文版全英文），搜索栏打开状态下切换语言即时更新且不丢失已输入内容；同时优化中文拼音输入法选词与深浅色高亮配色。
+- 🎨 **选中文字支持设置文字颜色与背景高亮**：
+  - **悬浮工具栏 + 右键菜单双入口**：选中一段文字后，通过悬浮工具栏的「文字颜色」与「背景颜色」按钮或右键菜单，即可一键应用或叠加 8 种精选文字颜色与 8 种柔和背景高亮色，并支持一键「清除」恢复默认样式。
+  - **快捷高亮与智能排版**：支持按 `⌘⇧H`（Windows 为 `Ctrl+Shift+H`）快速切换黄色背景高亮；支持深浅色主题自动护眼适配、加粗/斜体自动继承文字颜色、局部文字改色自然拆分，多行列表/待办批量着色时自动保留原有列表格式，同时分享与打印导出也完整保留颜色与高亮效果。
+- 📦 **三平台安装包齐全**：macOS（Apple Silicon / M 系列芯片）、macOS（Intel 芯片）与 Windows 10/11（`.exe` / `.msi`）均已发布，支持应用内自动更新。
+
+### English
+- 🔍 **Obsidian-Style Top Find & Replace with Full Bilingual UI**:
+  - **Pinned at the Top of Each Pane**: Press `⌘F` (`Ctrl+F` on Windows) or open **Find & Replace** from the pane More (`...`) menu to dock the search bar cleanly below the top bar — it stays fixed while scrolling long notes without obscuring text, works independently in split panes, and works in standalone external Markdown windows.
+  - **Compact Find + Collapsible Replace**: Opens as a single compact Find row with live match counts (`1 / 12`, `No results`, `Invalid regex`), Match case (`Aa`), Whole word, and Regular expression toggles, plus Previous/Next navigation; click **Replace** or press `⌥⌘F` (`Ctrl+H` on Windows) to expand the Replace row with **Replace** and **Replace all**.
+  - **Live Language Sync & Smoother Typing**: Every button, placeholder, tooltip, and status label matches MicaNote's active language (Simplified Chinese or English) and updates live when toggling languages without closing the bar or clearing your query, with smooth CJK input method handling and improved Light/Dark match highlights.
+- 🎨 **Inline Text Color & Background Highlight on Selection**:
+  - **Floating Toolbar & Context Menu**: Select any text to choose or combine 8 curated text colors and 8 soft background highlights from the floating toolbar or right-click menu, plus one-click **Clear** to reset back to default styling.
+  - **Quick Highlight & Clean Formatting**: Toggle soft yellow highlight anytime with `⌘⇧H` (`Ctrl+Shift+H` on Windows); automatically adapts colors for crisp readability in both Light and Dark themes, preserves bold/italic styling, splits partial re-colored ranges cleanly, keeps list/task formatting intact on multi-line selections, and carries colors through cleanly to HTML share and print exports.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) are all available with built-in auto-updates.
+
 ## v0.2.8 — Public Beta（公测版） · 2026-12-30
 
 ### 简体中文
