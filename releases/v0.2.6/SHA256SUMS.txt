@@ -1,0 +1,6 @@
+65650ea5546dc3fe5f1ae31286723071495ac88bfb31d6f2e4d945aee15f1695  MicaNote_0.2.6_aarch64.app.tar.gz
+a6f9a603d62cd464af3e3c828ccb37b57f41a81611e8c80f4d594e2f3e7c5b5e  MicaNote_0.2.6_aarch64.dmg
+bbd9ef0c4c6f7f424ed2efb9b78a6367356dcd5bf99c3177864ae987a9200187  MicaNote_0.2.6_x64_en-US.msi
+057feef6b1ef494343af567e1ca4b12e5dc7d0cb55e8c18a884d53fcfec43259  MicaNote_0.2.6_x64-setup.exe
+539e03826344927f103a147f42d02b3e3b95ad92c3a64abb6093adee7685dab9  MicaNote_0.2.6_x64.app.tar.gz
+fe9c1f65c549daf95c890ffc1dfa6cd584ffc3b19b2fa5f7328e37ad2e11eb51  MicaNote_0.2.6_x64.dmg

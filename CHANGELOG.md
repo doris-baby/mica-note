@@ -1,5 +1,23 @@
 # Changelog / 更新日志
 
+## v0.2.6 — Public Beta（公测版） · 2026-12-30
+
+### 简体中文
+- ☁️ **云同步全面加固与体验优化**：
+  - **GitHub 同步更省心**：支持直接粘贴仓库地址（如 `https://github.com/用户名/仓库名.git`）自动拆分填写用户名与仓库名；新建的空仓库或尚不存在的分支在首次同步时会自动完成初始化，不再报错中断；测试连接时会明确提示令牌无效、缺少写入权限或仓库不存在等问题。
+  - **WebDAV 同步全面兼容坚果云等网盘**：改为逐层目录扫描，兼容坚果云、群晖、Nextcloud 等常见网盘服务；全面修复中文名与含空格、`#`、`?`、`%` 等特殊字符文件名的同步问题，避免重复建目录或同步死循环；连接失败时会给出通俗提示（例如坚果云需使用「应用密码」）。
+  - **S3 / Cloudflare R2 / 阿里云 OSS / MinIO 自动适配**：自动识别不同服务商的域名格式与默认区域，自动去掉地址末尾重复的存储桶名，兼容仅授予子目录前缀权限的密钥；遇到密钥错误、区域不匹配、桶不存在或系统时间偏差时给出清晰的排查建议。
+  - **端到端加密与数据安全增强**：勾选端到端加密但尚未设置加密口令时，会直接提醒并阻止同步，不再悄悄以未加密方式上传；切换同步服务、仓库或存储桶时自动隔离同步记录，避免误删本地笔记；同步时自动忽略云端无关隐藏文件；跨设备首次同步内容完全一致的笔记不再产生多余的冲突副本。
+- 📦 **三平台安装包齐全**：macOS（Apple Silicon / M 系列芯片）、macOS（Intel 芯片）与 Windows 10/11（`.exe` / `.msi`）均已发布，支持应用内自动更新。
+
+### English
+- ☁️ **Major Cloud Sync Reliability & Usability Improvements**:
+  - **Easier GitHub Sync**: Paste a repository URL (such as `https://github.com/user/repo.git`) to auto-fill Owner and Repository; empty repositories and missing branches are initialized automatically on first sync; connection tests now give clear guidance for invalid tokens, read-only permissions, or missing repositories.
+  - **Better WebDAV Compatibility (Jianguoyun, NAS, Nextcloud, etc.)**: Switched to folder-by-folder scanning for broad server compatibility; properly handles Chinese filenames and special characters (spaces, `#`, `?`, `%`) to prevent duplicate folders or loops; connection failures now include clear hints (such as using an App Password on Jianguoyun).
+  - **Smarter S3 / Cloudflare R2 / Aliyun OSS / MinIO Setup**: Automatically adapts endpoint styles and default regions, removes duplicated bucket names at the end of endpoint URLs, supports prefix-scoped access keys during connection tests, and displays actionable error guidance.
+  - **Stronger Encryption & Safer Syncing**: Enabling end-to-end encryption without a saved passphrase now stops with a clear prompt instead of silently uploading unencrypted notes; switching sync targets resets the prior sync state safely to prevent accidental deletions; remote hidden/temporary files are skipped; and identical notes across devices no longer generate false conflict copies.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) are all available with built-in auto-updates.
+
 ## v0.2.5 — Public Beta（公测版） · 2026-12-30
 
 ### 简体中文
