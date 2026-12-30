@@ -1,5 +1,23 @@
 # Changelog / 更新日志
 
+## v0.2.7 — Public Beta（公测版） · 2026-12-30
+
+### 简体中文
+- 🚀 **大笔记库云同步全面提速与断点续传**：
+  - **先传文字笔记、再分批传附件**：当笔记库包含上千篇笔记与大量图片附件时，不再把所有文件塞进同一次全量上传。系统会优先快速上传轻量的文字笔记，再分批平稳上传图片与文档附件。
+  - **每批自动保存进度、支持断点续传**：每完成一批上传就立刻保存进度；若中途因网络波动或 GitHub 频率限制中断，已上传的内容不会丢失，再次点击同步直接从断点继续，不再从头重来或只留下单个文件。
+  - **遇到频率限制与网络波动自动重试**：同步 GitHub、WebDAV 与 S3 / R2 时，遇到临时繁忙或限流会自动等待并重试（真正的密码错误或权限不足仍会立刻提示，不会空等）。
+  - **左下角实时同步进度与更清晰的提示**：同步按钮现在会实时显示 `已完成/总数` 或「限流等待…」，鼠标悬停可查看完整说明；同步完成与失败提示的停留时间也已延长，便于完整查看进度与排查信息。
+- 📦 **三平台安装包齐全**：macOS（Apple Silicon / M 系列芯片）、macOS（Intel 芯片）与 Windows 10/11（`.exe` / `.msi`）均已发布，支持应用内自动更新。
+
+### English
+- 🚀 **Faster, Resumable Cloud Sync for Large Vaults**:
+  - **Text Notes First, Attachments in Batches**: Large vaults with hundreds of notes and attachments no longer push everything in one fragile request. Lightweight text notes upload first, followed by smaller steady batches of images and documents.
+  - **Per-Batch Checkpoints & Resume**: Progress is saved immediately after every completed batch. If sync is interrupted by a network hiccup or GitHub rate limit, completed files stay saved and clicking Sync again picks up right where it left off.
+  - **Automatic Retry for Rate Limits & Temporary Errors**: GitHub, WebDAV, and S3 / R2 now automatically wait and retry on throttling or brief server glitches while still failing fast on real permission or credential errors.
+  - **Live Progress & Longer Notifications**: The sidebar Sync button now displays live `completed/total` progress or `Rate limit…` with full details on hover, and sync success/error messages stay on screen longer so they are easy to read.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) are all available with built-in auto-updates.
+
 ## v0.2.6 — Public Beta（公测版） · 2026-12-30
 
 ### 简体中文

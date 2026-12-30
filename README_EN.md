@@ -65,7 +65,7 @@ Build a 100% local personal AI knowledge base on your own computer. Offline dual
 
 ---
 
-## ⬇️ Download (v0.2.6 Public Beta)
+## ⬇️ Download (v0.2.7 Public Beta)
 
 ### Recommended for macOS: Zero-Popup Quick Install
 
@@ -85,15 +85,15 @@ Global users can grab installers directly from **GitHub Releases**. Users in mai
 
 | Platform | File | 🌍 Global (GitHub) | 🇨🇳 China Fast Mirror | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| **macOS (Apple Silicon / M-series)** | `MicaNote_0.2.6_aarch64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.2.6/MicaNote_0.2.6_aarch64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.2.6/MicaNote_0.2.6_aarch64.dmg) | ✅ Available |
-| **macOS (Intel)** | `MicaNote_0.2.6_x64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.2.6/MicaNote_0.2.6_x64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.2.6/MicaNote_0.2.6_x64.dmg) | ✅ Available |
-| **Windows 10 / 11 (x64)** | `MicaNote_0.2.6_x64-setup.exe` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.2.6/MicaNote_0.2.6_x64-setup.exe) | [Fast Mirror](https://micanote.com/dl/v0.2.6/MicaNote_0.2.6_x64-setup.exe) | ✅ Available |
+| **macOS (Apple Silicon / M-series)** | `MicaNote_0.2.7_aarch64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.2.7/MicaNote_0.2.7_aarch64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.2.7/MicaNote_0.2.7_aarch64.dmg) | ✅ Available |
+| **macOS (Intel)** | `MicaNote_0.2.7_x64.dmg` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.2.7/MicaNote_0.2.7_x64.dmg) | [Fast Mirror](https://micanote.com/dl/v0.2.7/MicaNote_0.2.7_x64.dmg) | ✅ Available |
+| **Windows 10 / 11 (x64)** | `MicaNote_0.2.7_x64-setup.exe` | [Download](https://github.com/doris-baby/mica-note/releases/download/v0.2.7/MicaNote_0.2.7_x64-setup.exe) | [Fast Mirror](https://micanote.com/dl/v0.2.7/MicaNote_0.2.7_x64-setup.exe) | ✅ Available |
 | **iOS / Android** | — | — | — | 🗓️ Coming Soon |
 
-> - Windows `.msi` package is also attached on [GitHub Releases](https://github.com/doris-baby/mica-note/releases/tag/v0.2.6).
+> - Windows `.msi` package is also attached on [GitHub Releases](https://github.com/doris-baby/mica-note/releases/tag/v0.2.7).
 
 > - All releases & changelogs: [GitHub Releases](https://github.com/doris-baby/mica-note/releases)
-> - Checksums (SHA-256): [releases/v0.2.6/SHA256SUMS.txt](./releases/v0.2.6/SHA256SUMS.txt)
+> - Checksums (SHA-256): [releases/v0.2.7/SHA256SUMS.txt](./releases/v0.2.7/SHA256SUMS.txt)
 > - Desktop installers stay around 20 MB; speech packs download on demand the first time you record.
 
 ---

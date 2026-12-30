@@ -1,19 +1,19 @@
 {
-  "version": "0.2.6",
-  "notes": "MicaNote v0.2.6 更新：云同步全面加固与体验优化——GitHub 同步支持粘贴仓库地址自动拆解、空仓库与新分支首次同步自动初始化；WebDAV 同步全面兼容坚果云等网盘并修复中文与特殊字符文件名问题；S3 / Cloudflare R2 / 阿里云 OSS / MinIO 自动适配域名与目录前缀并提供更直观报错；强化端到端加密保护（未设口令时不再静默明文上传），修复跨设备与切换同步目标时的多余冲突副本。",
-  "pub_date": "2026-12-30T03:59:49.122Z",
+  "version": "0.2.7",
+  "notes": "MicaNote v0.2.7 更新：大笔记库云同步全面提速与断点续传——同步大量笔记与图片附件时改为「先传文字笔记、再分批传附件」，每完成一批立即保存进度；遇到网络波动或 GitHub 频率限制会自动等待重试，再次点击同步直接续传不再重头开始；左下角同步按钮新增实时进度与限流等待提示，错误提醒停留更久更易查看。",
+  "pub_date": "2026-12-30T06:09:25.558Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2djdkVzcUkvS1p1VGdzdW1kOUtOK0IxcVRjUzZzZTNDUWxYWDhmRTJLclIrV3pVL1N1bjlkWHJNRU1XSlJYeVp5MTUxdjh2VlJBUGw3RkR1b2pNYUlPNUhMWkJXNmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAyMzg0CWZpbGU6TWljYU5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMi42ClVJVjZZdzVUU0sxZHcxK2RKdGxSRmptLzUwRXhCam9aRFFoeVpVK3lBbnBIS0kvZ21ObTBnRjJWcDExK3hEZjZocmh6VGMvVkNQNXQxaFNkMlU5QkN3PT0K",
-      "url": "https://micanote.com/dl/v0.2.6/MicaNote_0.2.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2djdkVzcUkvS1JkZXIxU1pwOG1CTnREajlRYXFJa09yd3lhQmdyNzcwUHdpVTVpbzE4YzUwSHBianluMVFmUUUwenk1a0hpUTA1RVIyQk5xM2ZZdndYRnJvR0pwK1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEwMDU3CWZpbGU6TWljYU5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMi43Cjc4YTl5UFlsSGZBbGViQTlCaU5rZXlVUjRKRkVpNklMdjNNN2I4NXZIRUg5YTVXejBKRUZFVENqZlp0NVhQMXJ5L1JVbWg1cFlNQW10OWZXSkdlWUFRPT0K",
+      "url": "https://micanote.com/dl/v0.2.7/MicaNote_0.2.7_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2djdkVzcUkvS2U2NStFV1VFa0RjT0xmS0RDVlRnZlUydEpQN2lmSVlyYU50aUNRSEVMMllsVmpWV0lhVUNFTXJ4bElibVdtSkFtZ1YwTjVxOGJ6MENNeGFnNFIyNUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAyNDczCWZpbGU6TWljYU5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMi42CnpMaDdaanIyWm1oS1NYc2tReFlkSzNJZkdYWUMrbXZvclY1SStyNkxVb2RxWHRiaWRVZjRsMWxVZnY5MHlUd2pXdDRFZUlhSTNnWGpVeVBPczNlS0FRPT0K",
-      "url": "https://micanote.com/dl/v0.2.6/MicaNote_0.2.6_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2djdkVzcUkvS1EvQlZmZG83dk5tK1RVM3QyamRNZGkrOE9SZTJPVVkwRHpqUEtOUDN6VmxTaHBXS2swM3BQbk1qWDhzY1NHWGZPbGsxMDRVT201OVdiNCtrSTV5M0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEwMTExCWZpbGU6TWljYU5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMi43Cm1UY0pVNjVVQ05WYmdKaWZpN1pRWmQ2LzAvdjFYQ3BIOGlwUkYybW10aXJOL2ZqL1gzdHNsQVZtUjdVSEp3Ym9RU3djNGFQWlMvN2Jaem91MTRYa0NnPT0K",
+      "url": "https://micanote.com/dl/v0.2.7/MicaNote_0.2.7_x64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2djdkVzcUkvS1luSkFMWGhlOWtPTHo4Vk85ZWVObW9yc2dSZVNKMVJsc3dXVXdVcnpvcmszU1FBTWY2SjZOV3NRTi9aQmdZenVZTnlENTd5eEx4RllLZEJnSWgxa3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAzMTAwCWZpbGU6TWljYU5vdGVfMC4yLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi42ClFBM1ZDU0crRzlqdWg2elQ4ZzI3dmtGalVtMWJ1VTBSSmZFZURkVkNQQ3ZvWmtqdHE2UHNkelNlaVp5S3ZGazB6bncwZmx2UytBM0RCblFGL1BuWEJnPT0K",
-      "url": "https://micanote.com/dl/v0.2.6/MicaNote_0.2.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ2djdkVzcUkvS1d4KzZUT1pkV1FYdE5Dcyt5QTV1YzJtZ1ZoalhiZSs1QjlkWkpwSFZxK3RUSlNiSG1BbzB5Wmd6UllMMGpXU3l1Ykgwd2JWWE1NU05hekFHZTl5RndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEwODM4CWZpbGU6TWljYU5vdGVfMC4yLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi43Cll0Wko4eExkUDlRYXpIdFdwU2x3RHZmZHhsUGFSWmh0MlNSY1FvRkhDT3JrYTZHU3JTV3dkZXpoeER2dERDL2NsM0hYKzJodVQ2YTJSREgzdE1wMkR3PT0K",
+      "url": "https://micanote.com/dl/v0.2.7/MicaNote_0.2.7_x64-setup.exe"
     }
   }
 }
