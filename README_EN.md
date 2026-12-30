@@ -2,9 +2,9 @@
 
 # MicaNote
 
-**Fast local notes that listen, organize, and answer.**
+**General AI knows the world. MicaNote actually knows you.**
 
-Meetings, lectures, or daily writing—ready on day one. Live offline captions, instant takeaways, and 100% of your files stay on your computer.
+Build a 100% local personal AI knowledge base on your own computer. Offline dual-track audio & speaker ID, cited cross-vault Q&A, custom AI Skills (with offline visual web reports & Word export), study mind maps & flashcards—bring any major LLM or local Ollama, with zero cloud upload.
 
 [![Latest Release](https://img.shields.io/github/v/release/doris-baby/mica-note?label=latest&color=0ea5e9)](https://github.com/doris-baby/mica-note/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/doris-baby/mica-note/total?label=downloads&color=06b6d4)](https://github.com/doris-baby/mica-note/releases)
@@ -32,7 +32,15 @@ Meetings, lectures, or daily writing—ready on day one. Live offline captions, 
 
 ## ✨ Preview
 
-![MicaNote Hero Preview](./assets/preview-hero-en.png)
+### Personal AI Knowledge Base & Cited Vault Q&A
+
+![MicaNote Hero and Cited Q&A Preview](./assets/preview-hero-en.png)
+
+### Four Core Pillars: Audio Capture, Cited Q&A, Study Studio & Local Ownership
+
+![MicaNote Core Capabilities Preview](./assets/preview-features-en.png)
+
+### 100% Local-First Architecture & Model Freedom
 
 ![100% Local-First Architecture](./assets/preview-local-first-en.png)
 
@@ -40,18 +48,20 @@ Meetings, lectures, or daily writing—ready on day one. Live offline captions, 
 
 ## 🚀 Highlights
 
-- **100% Local · Zero Cloud Upload**
-  No account required and never routed through third-party servers. Write, record, and transcribe smoothly even offline on flights or trains; keep confidential meetings and personal drafts strictly on your own drive.
-- **3 Ready-Made Setups**
-  Pick **Work & Meetings**, **Study & Research**, or **Minimal Writing** on launch to get clean folders, templates, and AI helpers. Existing note folders open cleanly as-is without extra files dropped in.
-- **Bot-Free Dual-Track Recording & Speaker ID**
-  Captures your voice and remote audio separately without inviting any bot to the call. Live offline captions run locally, and naming a speaker once lets MicaNote recognize them next time.
-- **Ask Your Notes, Jump Straight to Proof**
-  Press `⌘J` to ask about one note or your whole notebook—every answer includes source cards that jump directly back to the original passage.
-- **Password Lock & One-Click AI Off Switch**
-  Lock sensitive notes behind a password so neither search nor AI can read them, or switch AI access off per note with one click.
-- **Free During Public Beta**
-  No credit card, no sign-up, and no note or recording limits. Even if optional cloud perks arrive later, local writing, offline core features, and all your notes stay free and readable forever.
+- **100% Local · Your Data Stays Yours, Any Model Welcome**
+  No account required—every note and recording is an ordinary local file on your drive, compatible with existing Obsidian folders. Connect DeepSeek, Claude, GPT, or run fully offline with local Ollama. Write, record, and search even without Wi-Fi, with zero lock-in.
+- **3 Ready-Made Knowledge Base Starters**
+  Pick **Work Knowledge Base**, **Study & Research KB**, or **Personal Thinking KB** on launch to get clean folders, templates, and AI Skills. Existing note folders open cleanly as-is without extra files dropped in.
+- **Bot-Free Dual-Track Recording, Speaker ID & One-Click Audio Reveal**
+  Captures your voice and remote audio separately without inviting any bot to the call. Live offline captions run locally and recognize named speakers automatically—complete with speakerphone echo filtering, quiet thermal mode, crash recovery, one-click audio reveal, and named export.
+- **Cited Cross-Vault Q&A & Deep Research (`⌘J`)**
+  Ask about one note or your entire vault—every answer includes clickable numbered citations that jump straight to the highlighted line or exact audio timestamp. Deep Research runs parallel lookups and previews line-by-line edits before changing any note.
+- **Custom AI Skill Workshop, Mind Maps & Flashcards**
+  Shape meeting recaps, weekly digests, or reading workflows in plain language. Skills can read note images and produce local Word (`.docx`) files or self-contained offline visual web reports. The Study setup also includes interactive mind maps and active-recall flashcards.
+- **Thoughtful Everyday Editing & Tasks**
+  Clicking sidebar items or bidirectional links opens them in a new tab without replacing your current note, and tabs shrink smoothly like a browser as you open more. Drag-and-drop or copy-paste attachments into crisp cards, click and drag images to resize, track task due dates with reminders (clean daily carry-over with zero duplicates), and create local share cards and exports.
+- **Layered Privacy & Free Public Beta**
+  Lock sensitive notes behind a password so neither search nor AI can read them, or switch AI access off per note with one click. No credit card, no sign-up, and no note or recording limits during beta—and the local core stays free and readable forever.
 
 ---
 
@@ -112,7 +122,7 @@ None at all. Everything stays on your computer—write as much and record as lon
 Never. Every note is a plain file on your drive, and the local core stays free and readable forever.
 
 **Do I really need no account and zero cloud uploads?**
-Yes—just download and open. Notes, recordings, and images stay strictly on your computer with no account required. To alert you about new beta builds, MicaNote performs at most one optional anonymous update check per day (random ID, app version, OS, and chip only—no notes or audio), which you can turn off anytime in Settings. Network access for backups or AI only happens when you configure your own services.
+Yes—just download and open. Notes, recordings, and images stay strictly on your computer with no account required. Run fully offline with local Ollama, or optionally connect your own LLM or backup drive. MicaNote only performs lightweight anonymous update checks (never notes or personal content), which you can turn off anytime in the Software Update window.
 
 ---
 
