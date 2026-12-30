@@ -1,5 +1,23 @@
 # Changelog / 更新日志
 
+## v0.2.8 — Public Beta（公测版） · 2026-12-30
+
+### 简体中文
+- ⏱️ **新增可配置的定时自动云同步**：
+  - **默认开启、默认每 15 分钟同步一次**：配置好 GitHub、WebDAV 或 S3 / R2 后，打开笔记库约 15 秒自动同步一次，之后每隔 15 分钟在后台静默保持多设备笔记一致。
+  - **设置页自由调整频率**：前往「设置 → 云同步」即可随时开关自动同步，支持 **5 / 10 / 15（推荐）/ 30 分钟、1 / 2 小时** 预设以及 **自定义分钟数（1–1440 分钟）**，保存后立即生效、无需重启。
+  - **智能避让、安静不打扰**：录音中、应用锁屏或正在手动同步时自动跳过；刚完成手动或启动同步时不会重复连发；无改动时完全静默不弹窗、不刷新编辑器，遇到相同的后台网络报错也会去重提示避免刷屏。
+  - **状态一目了然**：左下角同步按钮悬停时可查看当前自动同步频率。
+- 📦 **三平台安装包齐全**：macOS（Apple Silicon / M 系列芯片）、macOS（Intel 芯片）与 Windows 10/11（`.exe` / `.msi`）均已发布，支持应用内自动更新。
+
+### English
+- ⏱️ **Configurable Scheduled Auto-Sync**:
+  - **Enabled by Default Every 15 Minutes**: Once GitHub, WebDAV, or S3 / R2 is configured, MicaNote syncs automatically 15 seconds after opening your vault and every 15 minutes quietly in the background.
+  - **Customizable in Settings**: Toggle auto-sync on/off anytime under **Settings → Sync** and pick from **5 / 10 / 15 (Recommended) / 30 min, 1 / 2 hours**, or a **custom interval (1–1440 minutes)** — changes apply immediately without restarting.
+  - **Smart & Quiet Background Behavior**: Automatically skips while recording, locked, or syncing manually; avoids back-to-back runs right after a manual sync; stays silent with zero editor reloads when nothing changed; and deduplicates repeated background error notices.
+  - **Clear Status Tooltip**: Hovering over the sidebar Sync button shows your active auto-sync interval.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) are all available with built-in auto-updates.
+
 ## v0.2.7 — Public Beta（公测版） · 2026-12-30
 
 ### 简体中文
