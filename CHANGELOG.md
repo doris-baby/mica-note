@@ -1,5 +1,27 @@
 # Changelog / 更新日志
 
+## v0.2.5 — Public Beta（公测版） · 2026-12-30
+
+### 简体中文
+- 🖼️ **笔记图片右键菜单、多入口复制与大图预览**：
+  - **像 Obsidian 一样顺手操作图片**：在笔记中右键点击图片不再回退成原始代码，弹出专属操作菜单，支持「复制图片」「复制 Markdown」「复制图片地址（网络图片）」「查看大图」「恢复原始大小（已缩放时）」「编辑图片语法」「使用默认应用 / 浏览器打开」「在访达 / 资源管理器中显示（本地图片）」「图片另存为…」和「删除图片」。
+  - **多种快捷复制与剪切方式**：除了右键菜单，也可以直接点击选中图片后顶部悬浮工具栏里的「复制」按钮，或按 `⌘C` / `Ctrl+C` 复制、`⌘X` / `Ctrl+X` 剪切（可一步撤销）。支持本地笔记库图片、库外独立文档中的相对路径图片以及跨域网络图片。
+  - **双击查看大图与自由缩放**：双击笔记里的图片或从右键菜单点击「查看大图」，即可打开独立预览灯箱，支持显示原始分辨率、滚轮缩放、`+` / `-` / `0` 快捷键、一键适应窗口、复制图片、另存为以及 `Esc` 或点击空白处关闭。
+- 📋 **优化「标准会议纪要」模板，减少无效待办**：
+  - 移除内置「标准会议纪要」模板中默认的 `- [ ] @负责人 待办事项（截止日期）` 占位行（保留 `## Action Items` 标题），新建会议不再自动生成大量无效待办。
+  - 已有笔记库中未修改过的内置模板在重开应用后自动升级，完整保留用户自定义修改；同时忽略仅含空白字符的空待办行，避免误入待办列表。
+- 📦 **全平台就绪**：macOS（Apple Silicon / M 系列）、macOS（Intel）与 Windows 10/11（`.exe` / `.msi`）均已上线，支持应用内自动更新。
+
+### English
+- 🖼️ **Image Right-Click Menu, Quick Copy & Lightbox Preview**:
+  - **Obsidian-Style Context Menu**: Right-clicking an inline image keeps it rendered and selected while opening a dedicated menu with **Copy Image**, **Copy Markdown**, **Copy Image URL** (for web images), **View Full Size**, **Reset Size** (when resized), **Edit Markdown**, **Open in Default App / Open in Browser**, **Reveal in Finder / Show in File Explorer** (for local files), **Save Image As…**, and **Delete Image**.
+  - **Copy & Cut Anywhere**: Copy images from the right-click menu, the selected image's floating toolbar **Copy** button, or `⌘C` / `Ctrl+C` (`⌘X` / `Ctrl+X` to cut in one undoable step). Works smoothly with local vault images, relative images in standalone external notes, and cross-origin web images.
+  - **Double-Click Zoomable Lightbox**: Double-click any image or choose **View Full Size** to open an in-app preview showing original dimensions, scroll-wheel and `+` / `-` / `0` zoom controls, Fit, Copy Image, Save As, and `Esc` or backdrop dismiss.
+- 📋 **Cleaner Standard Meeting Template**:
+  - Removed the default `- [ ] @负责人 待办事项（截止日期）` placeholder task line from the built-in Standard Meeting template (keeping the `## Action Items` heading), so new meetings no longer add fake tasks.
+  - Existing vaults with an unmodified built-in template auto-upgrade cleanly on next open while preserving user customizations; whitespace-only checklist lines are also ignored.
+- 📦 **All Desktop Platforms Live**: macOS (Apple Silicon / M-series), macOS (Intel), and Windows 10/11 (`.exe` / `.msi`) are all available with built-in auto-updates.
+
 ## v0.2.4 — Public Beta（公测版） · 2026-12-30
 
 ### 简体中文
